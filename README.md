@@ -35,7 +35,7 @@ Project Flow
 <img width="471" height="173" alt="image" src="https://github.com/user-attachments/assets/5941c168-1dc5-4597-9ede-ff34c98cd8f8" />
 
 
-10. At the end, I wrote down what I could improve with more time like making it run automatically, sending a real email, or using live data instead of a CSV.
+
 
 
 
